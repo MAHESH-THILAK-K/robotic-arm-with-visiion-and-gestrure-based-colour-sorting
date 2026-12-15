@@ -4,9 +4,17 @@
 
 ### A 4-DOF robotic arm integrating colour-based object sorting, hand-gesture interaction, computer vision and ESP32-based embedded control.
 
-![Project](assets/robotic-arm-front.webp)
+<div align="center">
 
-**Mini Project III | Electronics and Communication Engineering**  
+[![ESP32](https://img.shields.io/badge/Platform-ESP32-blue?style=for-the-badge&logo=espressif)](https://www.espressif.com/)
+[![Computer Vision](https://img.shields.io/badge/Vision-YOLO%20%2B%20ESP32--CAM-purple?style=for-the-badge)](#)
+[![MediaPipe](https://img.shields.io/badge/Gesture-MediaPipe-orange?style=for-the-badge)](https://mediapipe.dev/)
+[![4 DOF](https://img.shields.io/badge/Arm-4--DOF-success?style=for-the-badge)](#)
+[![Prototype](https://img.shields.io/badge/Stage-Prototype-informational?style=for-the-badge)](#)
+
+</div>
+
+**Mini Project | Electronics and Communication Engineering**  
 **Mepco Schlenk Engineering College, Sivakasi**
 
 </div>
@@ -23,17 +31,17 @@ The system is designed to support **manual, recording and automatic operating mo
 
 ## Project Gallery
 
-| Robotic arm – front view | Pick-and-place setup |
-|:--:|:--:|
-| ![Robotic arm front view](assets/robotic-arm-front.webp) | ![Pick and place setup](assets/robotic-arm-pick-place.webp) |
+**PCB View**
+ <img width="1018" height="723" alt="PCB PIC" src="https://github.com/user-attachments/assets/2c485de9-78b1-4493-8af3-693e605b9055" />
+ 
 
-| Side view | Arm and gripper detail |
+Arm and gripper
 |:--:|:--:|
-| ![Robotic arm side view](assets/robotic-arm-side-view.webp) | ![Robotic arm detail](assets/robotic-arm-detail.webp) |
+<img width="768" height="1024" alt="WhatsApp Image 2026-12-13 at 3 28 13 PM (1)" src="https://github.com/user-attachments/assets/d2ab294e-e8f9-408d-ae22-dbc25f04df26" />
+<img width="936" height="1024" alt="WhatsApp Image 2026-12-13 at 3 28 13 PM" src="https://github.com/user-attachments/assets/8a5689f4-f523-4484-80d3-aca5e00f3a85" />
+<img width="3035" height="1971" alt="WhatsApp Image 2026-12-13 at 3 28 14 PM" src="https://github.com/user-attachments/assets/3853c401-8ff3-4351-a72a-b21e4f002886" />
+<img width="2072" height="2842" alt="WhatsApp Image 2026-12-13 at 3 28 17 PM (1)" src="https://github.com/user-attachments/assets/a8a84eb9-a122-4105-a729-5bbb94585deb" />
 
-| Controller and power electronics |
-|:--:|
-| ![Controller and power electronics](assets/electronics-and-controller.webp) |
 
 ## Key Features
 
@@ -137,11 +145,6 @@ Always verify the output voltage and current capability of each power module bef
 - Warehouse sorting concepts
 - Robotics and embedded-systems education
 
-## Team
-
-- **K. Mahesh Thilak**
-- **S. Vishnu Bharathi**
-- **J. Yogesh alias Padmanaban**
 
 **Department:** Electronics and Communication Engineering  
 **Institution:** Mepco Schlenk Engineering College, Sivakasi  
